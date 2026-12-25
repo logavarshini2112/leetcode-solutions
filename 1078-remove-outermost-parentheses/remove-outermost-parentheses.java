@@ -5,6 +5,7 @@ class Solution {
         int count=0;
         for(int i=0; i<n; i++){
             char ch = s.charAt(i);
+            // count=0;
             if(ch=='('){
                 if(count>0){
                     result.append(ch);
