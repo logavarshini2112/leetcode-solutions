@@ -17,6 +17,5 @@ class Solution {
         }
         rev=rev+word.substring(count);
         return rev;
-
     }
 }
