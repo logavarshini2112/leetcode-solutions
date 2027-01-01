@@ -1,14 +1,16 @@
 class Solution {
     public String firstPalindrome(String[] words) {
-        int n = words.length;
-        for(int i=0; i<n; i++){
-            StringBuilder one = new StringBuilder(words[i]);
-            String rev=one.reverse().toString();
-            if(words[i].equals(rev)){
-                return words[i];
-            }
+       int n = words.length;
+       for(int i=0; i<n; i++){
+        String one = words[i];
+        String res ="";
+        for(int j=one.length()-1; j>=0; j--){
+            res=res+one.charAt(j);
         }
-        return "";
-
+        if(one.equals(res)){
+            return one;
+        }
+       }
+       return "";
     }
 }
